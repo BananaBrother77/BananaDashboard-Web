@@ -3,7 +3,7 @@ import { isTypingTarget } from './settings.js';
 const translations = {
   en: {
     page_title: 'BananaDashboard | Desktop System Monitor',
-    hero_description: 'A server dashboard for your local machine.',
+    hero_description: 'A cross-platform desktop utility app.',
     hero_download: 'Download',
     stat_stars: 'GitHub stars',
     stat_downloads: 'Downloads',
@@ -54,7 +54,7 @@ const translations = {
   },
   de: {
     page_title: 'BananaDashboard | Desktop-Systemmonitor',
-    hero_description: 'Ein Server-Dashboard für deinen lokalen Rechner.',
+    hero_description: 'Eine plattformübergreifende Desktop-App.',
     hero_download: 'Herunterladen',
     stat_stars: 'GitHub-Sterne',
     stat_downloads: 'Downloads',
